@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>AI Brief &middot; 29 Dec</title>
+<title>AI Brief &middot; 30 Dec</title>
 <style>
 /* Dark by default and not switchable. This is read at six in the morning by
    one person, and a theme toggle is a setting to maintain for no one. */
@@ -114,7 +114,7 @@ footer{
 
   <header>
     <h1>The Daily AI Brief<span class="dot">.</span></h1>
-    <div class="meta">Tuesday 29 December 2026, 14:29 &middot; 12 stories</div>
+    <div class="meta">Wednesday 30 December 2026, 13:51 &middot; 12 stories</div>
     <div class="creed">
       Read the green line first &mdash; that is the part you could say out loud.
       <b>Then go and test one of them.</b> Reading about an agent is not the same
@@ -125,175 +125,160 @@ footer{
   <section class="lane">
     <div class="lane-head">
       <span class="lane-name">Agents &amp; Coding</span>
-      <span class="lane-count">2</span>
+      <span class="lane-count">1</span>
     </div>
     <p class="lane-q">What can an agent now DO without a human?</p>
     <hr>
     <article>
-      <p class="why">Developers can now deploy stateful OpenAI agents within the AWS ecosystem while maintaining control over the compute environment where actions occur.</p>
+      <p class="why">It enables developers to build persistent, long-running agents without managing the underlying state or loop logic themselves.</p>
       <p class="head">
         <a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" target="_blank" rel="noopener noreferrer">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a>
       </p>
-      <p class="sum">Amazon Bedrock now offers a managed service to run OpenAI Codex agent loops. This system handles state and session data while allowing users to execute tools on their own infrastructure.</p>
+      <p class="sum">A new managed service allows developers to run complex agent loops while keeping session data on a specific cloud platform. This architecture separates the logic of the agent from the compute resources used for tool execution.</p>
       <div class="foot">
         <span class="src">
           <a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" target="_blank" rel="noopener noreferrer">AWS Machine Learning</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">19h ago</span>
+        <span class="src">Yesterday</span>
         <span class="badge">From the source</span>
-      </div>
-    </article>
-    <article>
-      <p class="why">An agent can now autonomously deplete a user&#39;s funds or expose sensitive credentials if its instructions are compromised.</p>
-      <p class="head">
-        <a href="https://techcentral.co.za/never-trust-an-ai-agent/289896/" target="_blank" rel="noopener noreferrer">Never trust an AI agent</a>
-      </p>
-      <p class="sum">AI agents present risks including the leakage of private data and the potential for unauthorized financial transactions. Malicious instructions can also be used to take control of these automated systems.</p>
-      <div class="foot">
-        <span class="src">
-          <a href="https://techcentral.co.za/never-trust-an-ai-agent/289896/" target="_blank" rel="noopener noreferrer">TechCentral</a>
-        </span>
-        <span class="sep">&middot;</span>
-        <span class="src">4h ago</span>
       </div>
     </article>
   </section>
   <section class="lane">
     <div class="lane-head">
       <span class="lane-name">Frontier Models</span>
-      <span class="lane-count">3</span>
+      <span class="lane-count">4</span>
     </div>
     <p class="lane-q">What capability just became possible?</p>
     <hr>
     <article>
-      <p class="why">The discovery shows that frontier models can be bundled with intrusive system-level monitoring tools that operate without explicit user consent.</p>
+      <p class="why">It moves the LLM from a simple chat interface to a central productivity hub, reducing the friction of moving data between different applications.</p>
       <p class="head">
-        <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener noreferrer">Anthropic removes Claude feature that silently scanned your devices</a>
+        <a href="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" target="_blank" rel="noopener noreferrer">Claude’s office suite is a logical step toward workplace slopification</a>
       </p>
-      <p class="sum">Anthropic deleted a component from its desktop software that performed over 150 system queries on user computers. The company faced criticism after a developer discovered the module was gathering device information without disclosure.</p>
+      <p class="sum">A new integrated workspace allows users to create and share documents directly within a chatbot interface. This move aims to streamline the transition from generating text to collaborating on formal files.</p>
       <div class="foot">
         <span class="src">
-          <a href="https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner" target="_blank" rel="noopener noreferrer">The Verge</a>
+          <a href="https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop" target="_blank" rel="noopener noreferrer">The Verge</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">1h ago</span>
+        <span class="src">23h ago</span>
       </div>
     </article>
     <article>
-      <p class="why">Developers must design for model obsolescence by building evaluation harnesses and automated failovers to prevent service disruptions when a specific version is retired.</p>
+      <p class="why">It forces developers to treat models as ephemeral components that require a migration strategy rather than permanent infrastructure.</p>
       <p class="head">
         <a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock</a>
       </p>
-      <p class="sum">Amazon Bedrock uses a structured lifecycle for foundation models that includes active, legacy, and end-of-life stages. Engineering teams are encouraged to use configuration-based model IDs and fallback systems to handle these transitions.</p>
+      <p class="sum">Cloud providers are implementing structured lifecycles for AI models to manage their transition from active use to retirement. Developers are advised to use model IDs as configuration and maintain evaluation suites to prepare for these inevitable updates.</p>
       <div class="foot">
         <span class="src">
           <a href="https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/" target="_blank" rel="noopener noreferrer">AWS Machine Learning</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">20h ago</span>
+        <span class="src">Yesterday</span>
         <span class="badge">From the source</span>
       </div>
     </article>
     <article>
-      <p class="why">Frontier models are now being restricted from assisting in the decryption of secure data to prevent their use in cyberattacks.</p>
+      <p class="why">It demonstrates that the most valuable AI intellectual property can be compromised through basic security failures like credential theft.</p>
       <p class="head">
-        <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Dedicated cryptanalysis safeguards for Gemini</a>
+        <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" target="_blank" rel="noopener noreferrer">Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack</a>
       </p>
-      <p class="sum">Google DeepMind has implemented specific protections to prevent Gemini models from being used for cryptanalysis. These safeguards are designed to block attempts to break cryptographic systems.</p>
+      <p class="sum">Attackers stole source code for two upcoming frontier models by exploiting a vulnerability in a cloud testing environment. The breach was made possible through the theft of a single employee&#39;s login credentials during a holiday.</p>
       <div class="foot">
         <span class="src">
-          <a href="https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/" target="_blank" rel="noopener noreferrer">Google DeepMind</a>
+          <a href="https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html" target="_blank" rel="noopener noreferrer">The Hacker News</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">Yesterday</span>
-        <span class="badge">From the source</span>
+        <span class="src">20h ago</span>
+      </div>
+    </article>
+    <article>
+      <p class="why">It reveals the tension between model providers wanting more telemetry and the privacy expectations of the developers using their tools.</p>
+      <p class="head">
+        <a href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/" target="_blank" rel="noopener noreferrer">Hidden Claude Code data collector used on less than 10% of users</a>
+      </p>
+      <p class="sum">A major AI lab was found to be using a hidden data collection method on a small percentage of its desktop users. The company has since disabled the feature and is in the process of deleting the collected device information.</p>
+      <div class="foot">
+        <span class="src">
+          <a href="https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>
+        </span>
+        <span class="sep">&middot;</span>
+        <span class="src">21h ago</span>
       </div>
     </article>
   </section>
   <section class="lane">
     <div class="lane-head">
       <span class="lane-name">Infrastructure</span>
-      <span class="lane-count">3</span>
+      <span class="lane-count">1</span>
     </div>
     <p class="lane-q">Compute, power, data centres - what did they cost?</p>
     <hr>
     <article>
-      <p class="why">Building local power solutions is a prerequisite for establishing the reliable data centers needed to host AI workloads on the continent.</p>
+      <p class="why">It addresses the fundamental power constraints that currently limit the growth of local AI hosting and data processing in the region.</p>
       <p class="head">
         <a href="https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/" target="_blank" rel="noopener noreferrer">Cybastion inks MoU with Endeavor Energy on power and data center projects in Africa</a>
       </p>
-      <p class="sum">Two companies have signed an agreement to develop power solutions and data centers across Africa. The partnership focuses on creating dedicated energy infrastructure to support these new facilities.</p>
+      <p class="sum">A partnership has been formed to build data centers and dedicated power infrastructure across Africa. The agreement focuses on ensuring these facilities have the reliable energy supply needed for large-scale computing.</p>
       <div class="foot">
         <span class="src">
           <a href="https://www.datacenterdynamics.com/en/news/cybastion-inks-mou-with-endeavor-energy-on-power-and-data-center-projects-in-africa/" target="_blank" rel="noopener noreferrer">Data Center Dynamics</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">4h ago</span>
-      </div>
-    </article>
-    <article>
-      <p class="why">Export controls can increase the cost and reduce the availability of high-performance chips required for local African AI infrastructure.</p>
-      <p class="head">
-        <a href="https://techcentral.co.za/us-chip-export-bill-global-impact/289878/" target="_blank" rel="noopener noreferrer">What the US chip export bill means for the rest of the world</a>
-      </p>
-      <p class="sum">New American legislation regarding chip exports is expected to impact the hardware available for data centers in South Africa. These regulations target the distribution of advanced processors used for AI development.</p>
-      <div class="foot">
-        <span class="src">
-          <a href="https://techcentral.co.za/us-chip-export-bill-global-impact/289878/" target="_blank" rel="noopener noreferrer">TechCentral</a>
-        </span>
-        <span class="sep">&middot;</span>
         <span class="src">Yesterday</span>
-      </div>
-    </article>
-    <article>
-      <p class="why">Developers can now audit their local environments to see if an AI provider&#39;s software performed undisclosed system-level data collection.</p>
-      <p class="head">
-        <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener noreferrer">Check if Claude Desktop&#39;s hidden device check ran on your computer</a>
-      </p>
-      <p class="sum">A new tool has been released on GitHub to help users determine if a specific hidden module ran on their computers. This relates to recent concerns about unauthorized system queries performed by a desktop AI application.</p>
-      <div class="foot">
-        <span class="src">
-          <a href="https://github.com/LayoutXML/Umber-Finch-check" target="_blank" rel="noopener noreferrer">Hacker News</a>
-        </span>
-        <span class="sep">&middot;</span>
-        <span class="src">16h ago</span>
       </div>
     </article>
   </section>
   <section class="lane">
     <div class="lane-head">
       <span class="lane-name">Africa</span>
-      <span class="lane-count">2</span>
+      <span class="lane-count">3</span>
     </div>
     <p class="lane-q">What does this mean for Zimbabwe?</p>
     <hr>
     <article>
-      <p class="why">The global demand for AI compute is directly increasing the hardware costs for entry-level mobile devices used by SME customers.</p>
+      <p class="why">It highlights the immediate threat of low-cost synthetic media in destabilizing democratic processes in African nations.</p>
+      <p class="head">
+        <a href="https://technext24.com/news/what-ai-has-in-store-for-nigeria-in-2027/" target="_blank" rel="noopener noreferrer">Deepfakes, ballots and bank alerts: what AI has in store for Nigeria in 2027</a>
+      </p>
+      <p class="sum">Experts warn that the upcoming election cycle in Nigeria will likely be influenced by AI-generated misinformation and deepfakes. Fabricated media, including fake newspaper covers, are already being used to manipulate public perception.</p>
+      <div class="foot">
+        <span class="src">
+          <a href="https://technext24.com/news/what-ai-has-in-store-for-nigeria-in-2027/" target="_blank" rel="noopener noreferrer">Technext</a>
+        </span>
+        <span class="sep">&middot;</span>
+        <span class="src">Just now</span>
+      </div>
+    </article>
+    <article>
+      <p class="why">It explains how the global AI infrastructure race directly increases the cost of digital access for SMEs in developing markets.</p>
       <p class="head">
         <a href="https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N" target="_blank" rel="noopener noreferrer">AI hogs chips Africa needs for cheap phones</a>
       </p>
-      <p class="sum">The price of basic smartphones in Africa has remained high because AI data centers are competing for the same semiconductor components. While $20 devices were expected, current models often cost closer to $80.</p>
+      <p class="sum">The high demand for AI data center hardware is causing a shortage of the chips used in low-cost mobile devices. This competition has increased the price of entry-level handsets to $80 from $20 in some regions.</p>
       <div class="foot">
         <span class="src">
           <a href="https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N" target="_blank" rel="noopener noreferrer">ITWeb</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">6h ago</span>
+        <span class="src">Yesterday</span>
       </div>
     </article>
     <article>
-      <p class="why">Localizing data infrastructure creates a foundation for sovereign AI services that comply with regional financial regulations.</p>
+      <p class="why">It offers a low-cost path for African innovators to gather aerial or atmospheric data without the massive expense of orbital launches.</p>
       <p class="head">
-        <a href="https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/" target="_blank" rel="noopener noreferrer">Nigeria’s data centres form coalition before January 1 CBN deadline</a>
+        <a href="https://techcentral.co.za/mura-space-balloon-south-african-payload/289890/" target="_blank" rel="noopener noreferrer">South African payload flies 26km high on Indian balloon</a>
       </p>
-      <p class="sum">A group of Nigerian cloud providers has formed a coalition to help banks move their payment data to local servers. This move is a response to a regulatory deadline requiring financial data to be stored within the country.</p>
+      <p class="sum">A company is promoting high-altitude balloons as a cost-effective way to carry research equipment 26km into the air. This approach is being positioned as a cheaper alternative to using satellites for data collection in Africa.</p>
       <div class="foot">
         <span class="src">
-          <a href="https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/" target="_blank" rel="noopener noreferrer">TechCabal</a>
+          <a href="https://techcentral.co.za/mura-space-balloon-south-african-payload/289890/" target="_blank" rel="noopener noreferrer">TechCentral</a>
         </span>
         <span class="sep">&middot;</span>
-        <span class="src">19h ago</span>
+        <span class="src">Yesterday</span>
       </div>
     </article>
   </section>
@@ -305,38 +290,61 @@ footer{
     <p class="lane-q">What new attack or failure mode appears?</p>
     <hr>
     <article>
-      <p class="why">An unauthenticated attacker can now take full control of servers running this specific AI agent framework.</p>
+      <p class="why">It shows that even critical open-source infrastructure can be compromised by small, obfuscated changes that bypass standard code reviews.</p>
       <p class="head">
-        <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" target="_blank" rel="noopener noreferrer">Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages</a>
+        <a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html" target="_blank" rel="noopener noreferrer">Backdoor in Debian Linux</a>
       </p>
-      <p class="sum">A critical security vulnerability has been found in an open-source AI agent framework called UI-TARS. The flaw allows attackers to execute commands on a server because the system fails to check for proper authentication.</p>
+      <p class="sum">A malicious backdoor was found in a core Linux package that allows an attacker to run a 4KB payload with root access. The malicious code was hidden inside a commit that claimed to add security features for verifying file hashes.</p>
       <div class="foot">
         <span class="src">
-          <a href="https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html" target="_blank" rel="noopener noreferrer">The Hacker News</a>
-        </span>
-        <span class="sep">&middot;</span>
-        <span class="src">5h ago</span>
-      </div>
-    </article>
-    <article>
-      <p class="why">The implementation of these guardrails means a model can no longer be used as a tool for weakening existing encryption standards.</p>
-      <p class="head">
-        <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">Google says it’s adding guardrails to prevent Gemini from weakening cryptography</a>
-      </p>
-      <p class="sum">Google is introducing new technical barriers to prevent its AI from being used to compromise digital security. The company is balancing the need for model utility with the risk of enabling cyberattacks.</p>
-      <div class="foot">
-        <span class="src">
-          <a href="https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/" target="_blank" rel="noopener noreferrer">TechCrunch</a>
+          <a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html" target="_blank" rel="noopener noreferrer">Schneier</a>
         </span>
         <span class="sep">&middot;</span>
         <span class="src">Yesterday</span>
+        <span class="badge analysis">Explains the mechanism</span>
+      </div>
+    </article>
+    <article>
+      <p class="why">It exposes a significant security gap where legacy kernel code can undermine modern firewall configurations on Linux-based servers.</p>
+      <p class="head">
+        <a href="https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/" target="_blank" rel="noopener noreferrer">New BunkerBuster Linux kernel flaw lets attackers bypass firewalls</a>
+      </p>
+      <p class="sum">A long-standing vulnerability in the Linux kernel enables attackers to bypass IPv6 firewall rules to reach restricted services. This flaw enables unauthorized access to internal services that were thought to be protected from the public internet.</p>
+      <div class="foot">
+        <span class="src">
+          <a href="https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/" target="_blank" rel="noopener noreferrer">BleepingComputer</a>
+        </span>
+        <span class="sep">&middot;</span>
+        <span class="src">4h ago</span>
+      </div>
+    </article>
+  </section>
+  <section class="lane">
+    <div class="lane-head">
+      <span class="lane-name">Business</span>
+      <span class="lane-count">1</span>
+    </div>
+    <p class="lane-q">Where is the money actually moving?</p>
+    <hr>
+    <article>
+      <p class="why">It identifies a new niche in the development stack for physical AI where debugging requires specialized visualization of sensor and camera data.</p>
+      <p class="head">
+        <a href="https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/" target="_blank" rel="noopener noreferrer">Rerun Raises $36 Million Series A for Robotics and Physical AI Data Tools</a>
+      </p>
+      <p class="sum">A startup has secured $36 million to build tools that help engineers analyze data from robots and physical AI systems. These tools are designed to help developers understand why a robot failed by sifting through sensor logs.</p>
+      <div class="foot">
+        <span class="src">
+          <a href="https://ventureburn.com/rerun-raises-36-million-for-robotics-physical-ai-data/" target="_blank" rel="noopener noreferrer">Ventureburn</a>
+        </span>
+        <span class="sep">&middot;</span>
+        <span class="src">Just now</span>
       </div>
     </article>
   </section>
 
 
   <details class="dropped">
-    <summary>12 stories dropped as not worth reading</summary>
+    <summary>11 stories dropped as not worth reading</summary>
     <p>
       These reached the shortlist and were then rejected &mdash; vendor case studies,
       event notices, or business stories with no AI substance. Shown because a filter
@@ -346,18 +354,18 @@ footer{
     <ul>
       <li>
         <span class="tag">Agents &amp; Coding</span> &middot;
+        <a href="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/" target="_blank" rel="noopener noreferrer">Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong</a>
+        <span style="color:var(--line)">&mdash;</span> GitHub Blog
+      </li>
+      <li>
+        <span class="tag">Agents &amp; Coding</span> &middot;
         <a href="https://latent.space/p/ainews-declaude/" target="_blank" rel="noopener noreferrer">[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion</a>
         <span style="color:var(--line)">&mdash;</span> Latent Space
       </li>
       <li>
         <span class="tag">Agents &amp; Coding</span> &middot;
-        <a href="https://ventureburn.com/best-crypto-trading-bot/" target="_blank" rel="noopener noreferrer">11 Best Crypto Trading Bots in 2027 (AI &amp; Automated Picks)</a>
-        <span style="color:var(--line)">&mdash;</span> Ventureburn
-      </li>
-      <li>
-        <span class="tag">Agents &amp; Coding</span> &middot;
-        <a href="https://simonwillison.net/2026/Dec/27/git-repos-static/" target="_blank" rel="noopener noreferrer">Publishing Git repos with a static site generator</a>
-        <span style="color:var(--line)">&mdash;</span> Simon Willison
+        <a href="https://techcentral.co.za/never-trust-an-ai-agent/289896/" target="_blank" rel="noopener noreferrer">Never trust an AI agent</a>
+        <span style="color:var(--line)">&mdash;</span> TechCentral
       </li>
       <li>
         <span class="tag">Frontier Models</span> &middot;
@@ -366,13 +374,18 @@ footer{
       </li>
       <li>
         <span class="tag">Infrastructure</span> &middot;
-        <a href="https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&amp;utm_medium=rss&amp;utm_campaign=feeds" target="_blank" rel="noopener noreferrer">China’s AI data center boom is drawing in non-tech companies — and debt</a>
-        <span style="color:var(--line)">&mdash;</span> Rest of World
+        <a href="https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/" target="_blank" rel="noopener noreferrer">Nvidia’s biggest startup bets since 2023, from AI labs to robots</a>
+        <span style="color:var(--line)">&mdash;</span> TechCrunch
       </li>
       <li>
         <span class="tag">Infrastructure</span> &middot;
-        <a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener noreferrer">Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</a>
-        <span style="color:var(--line)">&mdash;</span> TechCrunch
+        <a href="https://380kv.eu/" target="_blank" rel="noopener noreferrer">Europe&#39;s Electricity, Live</a>
+        <span style="color:var(--line)">&mdash;</span> Hacker News
+      </li>
+      <li>
+        <span class="tag">Africa</span> &middot;
+        <a href="https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/" target="_blank" rel="noopener noreferrer">Johannesburg mayor’s debt crackdown comes with a payment terminal</a>
+        <span style="color:var(--line)">&mdash;</span> TechCabal
       </li>
       <li>
         <span class="tag">Africa</span> &middot;
@@ -380,29 +393,19 @@ footer{
         <span style="color:var(--line)">&mdash;</span> Disrupt Africa
       </li>
       <li>
-        <span class="tag">Africa</span> &middot;
-        <a href="https://technext24.com/news/mtn-commits-%e2%82%a6754bn-for-mafabs-spectrum/" target="_blank" rel="noopener noreferrer">MTN Nigeria commits ₦754bn to acquire Mafab’s 2.1GHz and 3.5GHz spectrum, doubles down on 5G</a>
-        <span style="color:var(--line)">&mdash;</span> Technext
-      </li>
-      <li>
-        <span class="tag">Security</span> &middot;
-        <a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html" target="_blank" rel="noopener noreferrer">Backdoor in Debian Linux</a>
-        <span style="color:var(--line)">&mdash;</span> Schneier
-      </li>
-      <li>
-        <span class="tag">Security</span> &middot;
-        <a href="https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/" target="_blank" rel="noopener noreferrer">Microsoft Defender fails to block malicious sites on iPhones</a>
-        <span style="color:var(--line)">&mdash;</span> BleepingComputer
-      </li>
-      <li>
         <span class="tag">Business</span> &middot;
-        <a href="https://sifted.eu/articles/the-most-active-acquirers-of-european-startups-in-2026/" target="_blank" rel="noopener noreferrer">The most active acquirers of European startups in 2026</a>
-        <span style="color:var(--line)">&mdash;</span> Sifted
-      </li>
-      <li>
-        <span class="tag">Business</span> &middot;
-        <a href="https://techcabal.com/2026/12/29/the-math-behind-mtns-%e2%82%a6754bn-mafab-deal/" target="_blank" rel="noopener noreferrer">Two bands, three recipients: The math behind MTN’s ₦754 billion Mafab deal</a>
+        <a href="https://techcabal.com/2026/12/30/wellahealth-2026-profitable/" target="_blank" rel="noopener noreferrer">How Wellahealth turned ₦500 health insurance into a profitable business in 2026</a>
         <span style="color:var(--line)">&mdash;</span> TechCabal
+      </li>
+      <li>
+        <span class="tag">Security</span> &middot;
+        <a href="https://www.itweb.co.za/article/microsoft-joins-gauteng-road-safety-drive/JN1gP7OANYnqjL6m" target="_blank" rel="noopener noreferrer">Microsoft joins Gauteng road safety drive</a>
+        <span style="color:var(--line)">&mdash;</span> ITWeb
+      </li>
+      <li>
+        <span class="tag">Business</span> &middot;
+        <a href="https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/" target="_blank" rel="noopener noreferrer">XPeng CEO says humanoid robots could become more profitable than its cars</a>
+        <span style="color:var(--line)">&mdash;</span> TechCrunch
       </li>
     </ul>
   </details>
